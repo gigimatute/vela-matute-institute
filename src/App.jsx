@@ -50,6 +50,15 @@ const defaultBiblioteca = [
     texto_es: "El Prof. Matute Brouzés fue entrevistado por Globovisión, canal nacional de Venezuela, para hablar sobre cómo enfrentar el riesgo de consumo de drogas y alcohol derivado de la ansiedad tras el terremoto que afectó al país.",
     texto_en: "Prof. Matute Brouzés was interviewed by Globovisión, Venezuela's national television channel, about addressing the risk of drug and alcohol use stemming from the anxiety caused by the earthquake that struck the country."
   },
+  {
+    badgeClass: "live", badge_es: "Recurso descargable", badge_en: "Downloadable resource",
+    titulo_es: "Neurotoxicidad y deterioro cognitivo en la adiccion",
+    titulo_en: "Neurotoxicity and cognitive decline in addiction",
+    texto_es: "Documento de referencia sobre los mecanismos fisiopatologicos del dano cognitivo por cocaina y heroina/opioides.",
+    texto_en: "Reference document on the pathophysiological mechanisms of cognitive damage from cocaine and heroin/opioid use.",
+    link_es: "/biblioteca/neurotoxicidad-adiccion-cliad.html",
+    link_en: "/biblioteca/neurotoxicity-addiction-cliad-en.html"
+  },
 ];
 
 function sheetURL(tab) {
@@ -256,6 +265,17 @@ export default function App() {
           <h3 data-en>{item.titulo_en || item.titulo_es}</h3>
           <p data-es>{item.texto_es}</p>
           <p data-en>{item.texto_en || item.texto_es}</p>
+          {(item.link_es || item.link_en) && (
+            <a
+              href={lang === "en" ? (item.link_en || item.link_es) : (item.link_es || item.link_en)}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ display: "inline-block", marginTop: "12px", fontWeight: 600, textDecoration: "underline" }}
+            >
+              <span data-es>Leer documento -&gt;</span>
+              <span data-en>Read document -&gt;</span>
+            </a>
+          )}
         </div>
       ))}
     </div>
