@@ -517,3 +517,5 @@
   .gallery figure{margin:0; position:relative; border-radius:10px; overflow:hidden; border:1px solid var(--line); background:var(--ink-deep);}
   .gallery img{width:100%; height:200px; object-fit:cover; object-position:center 30%;}
   .gallery figcaption{font-size:0.72rem; color:var(--parchment-dim); padding:8px 10px;}
+
+  .person-photo{width:132px; height:132px; border-radius:50%; object-fit:cover; object-position:center 14%; border:2px solid var(--flame); margin:14px 0 14px; display:block;}
