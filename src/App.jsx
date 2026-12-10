@@ -138,6 +138,7 @@ export default function App() {
       <a href="#modulos" data-es>Módulos</a><a href="#modulos" data-en>Modules</a>
       <a href="#recursos" data-es>Recursos</a><a href="#recursos" data-en>Resources</a>
       <a href="#alcance" data-es>Nuestro Alcance</a><a href="#alcance" data-en>Our Reach</a>
+      <a href="#noticias" data-es>Noticias</a><a href="#noticias" data-en>News</a>
       <a href="#catedra" data-es>La Cátedra</a><a href="#catedra" data-en>The Chair</a>
     </nav>
   </div>
@@ -358,6 +359,37 @@ export default function App() {
   </div>
 </section>
 
+<section id="noticias">
+  <div className="wrap">
+    <p className="eyebrow" data-es>Noticias</p>
+    <p className="eyebrow" data-en>News</p>
+    <article className="news-card">
+      <img className="news-cover" src="/noticias/gigi-directora-cliad.jpg" alt="Dra. Guilliana Matute, Directora Internacional de la CLIAD" loading="lazy" />
+      <div className="news-body">
+        <p className="news-date" data-es>14 de noviembre de 2026 · Evento N.º 285 · 23.º aniversario de la CLIAD</p>
+        <p className="news-date" data-en>November 14, 2026 · Event No. 285 · CLIAD 23rd anniversary</p>
+        <h2 className="news-title" data-es-block>La Dra. Guilliana Matute asume como Directora Internacional de la Cátedra Libre Antidrogas (CLIAD), Sede Miami, Florida (USA)</h2>
+        <h2 className="news-title" data-en-block>Dr. Guilliana Matute becomes International Director of the Cátedra Libre Antidrogas (CLIAD), Miami Chapter, Florida (USA)</h2>
+        <div data-es-block>
+          <p>En el marco del Evento N.º 285 y del 23.º aniversario de la Cátedra Libre Antidrogas (CLIAD) de la UPEL-IPC, se dio a conocer el nombramiento de la Dra. Guilliana Matute, médica egresada de la Universidad de Carabobo, como Directora Internacional de la CLIAD, Sede Miami, Florida (USA).</p>
+          <p>Fundada el 25 de octubre de 2003 por el Prof. Hernán Oswaldo Matute Brouzés, la CLIAD tiene un récord mundial en eventos a nivel universitario, 89 ponentes especialistas y es creadora del Lazo Azul y la Bandera Antidrogas.</p>
+          <p>Desde este cargo, la Dra. Matute llevará el modelo pedagógico de la Cátedra a Estados Unidos, comenzando por Florida a partir de 2027, con prevención educativa, gratuita y bilingüe —charlas, talleres y formación de multiplicadores— para escuelas, familias y comunidades hispanas.</p>
+        </div>
+        <div data-en-block>
+          <p>During Event No. 285 and the 23rd anniversary of the Cátedra Libre Antidrogas (CLIAD) at UPEL-IPC, the appointment of Dr. Guilliana Matute, a physician trained at the Universidad de Carabobo, as International Director of CLIAD, Miami Chapter, Florida (USA), was announced.</p>
+          <p>Founded on October 25, 2003 by Prof. Hernán Oswaldo Matute Brouzés, CLIAD holds a world record for university-level events, has hosted 89 specialist speakers, and is the creator of the Blue Ribbon and the Anti-Drug Flag.</p>
+          <p>In this role, Dr. Matute will bring the Chair's pedagogical model to the United States, beginning in Florida in 2027, with free, bilingual preventive education —talks, workshops and training of multipliers— for schools, families and Hispanic communities.</p>
+        </div>
+        <div className="founder-quote" style={{marginTop: '20px'}}>
+          <span data-es>"Prevenir es la forma más bonita de cuidar."</span>
+          <span data-en>"Prevention is the most beautiful way to care."</span>
+          <cite data-es>Dra. Guilliana Matute</cite><cite data-en>Dr. Guilliana Matute</cite>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
 <section id="catedra">
   <div className="wrap founder">
     <div className="founder-card">
@@ -382,8 +414,8 @@ export default function App() {
 
       <div style={{height: '1px', background: 'var(--line)', margin: '26px 0'}}></div>
 
-      <div className="founder-name" data-es>Dra. Giulliana Matute</div>
-      <div className="founder-name" data-en>Dr. Giulliana Matute</div>
+      <div className="founder-name" data-es>Dra. Guilliana Matute</div>
+      <div className="founder-name" data-en>Dr. Guilliana Matute</div>
       <div className="founder-role" data-es>Directora Internacional de la Cátedra</div>
       <div className="founder-role" data-en>International Director of the Chair</div>
       <div className="founder-bio">
@@ -391,11 +423,19 @@ export default function App() {
         <p data-en>Physician and founder of Vela Salud. Leads the Chair's international outreach, bringing its academic mission to Spanish-speaking communities in the United States.</p>
       </div>
 
-      <div style={{marginTop: '26px', border: '1px dashed var(--line)', borderRadius: '10px', padding: '18px', textAlign: 'center'}}>
-        <p style={{fontFamily: '\'IBM Plex Mono\', monospace', fontSize: '0.7rem', letterSpacing: '0.06em', textTransform: 'uppercase', color: 'var(--sage)', margin: '0 0 6px'}} data-es>Galería de trayectoria</p>
-        <p style={{fontFamily: '\'IBM Plex Mono\', monospace', fontSize: '0.7rem', letterSpacing: '0.06em', textTransform: 'uppercase', color: 'var(--sage)', margin: '0 0 6px'}} data-en>Photo gallery</p>
-        <p style={{fontSize: '0.82rem', color: 'var(--parchment-dim)', margin: '0'}} data-es>Próximamente: fotos, reconocimientos y momentos del trabajo de la Cátedra a lo largo de los años.</p>
-        <p style={{fontSize: '0.82rem', color: 'var(--parchment-dim)', margin: '0'}} data-en>Coming soon: photos, awards, and moments from the Chair's work over the years.</p>
+      <div style={{marginTop: '26px'}}>
+        <p className="eyebrow" data-es>Galería · Evento N.º 285</p>
+        <p className="eyebrow" data-en>Gallery · Event No. 285</p>
+        <div className="gallery">
+          <figure><img src="/noticias/evento-285-discurso.jpg" alt="Evento N.º 285 · 23.º aniversario" loading="lazy" /><figcaption><span data-es>Evento N.º 285 · 23.º aniversario</span><span data-en>Event No. 285 · 23rd anniversary</span></figcaption></figure>
+          <figure><img src="/noticias/auditorio-evento-285.jpg" alt="El auditorio durante el Evento N.º 285" loading="lazy" /><figcaption><span data-es>El auditorio durante el Evento N.º 285</span><span data-en>The audience at Event No. 285</span></figcaption></figure>
+          <figure><img src="/noticias/gaceta-municipal-cliad.jpg" alt="Reconocimiento a la Cátedra Libre Antidrogas" loading="lazy" /><figcaption><span data-es>Reconocimiento a la Cátedra Libre Antidrogas</span><span data-en>Recognition of the Cátedra Libre Antidrogas</span></figcaption></figure>
+          <figure><img src="/noticias/equipo-cliad.jpg" alt="Equipo de la CLIAD" loading="lazy" /><figcaption><span data-es>Equipo de la CLIAD</span><span data-en>The CLIAD team</span></figcaption></figure>
+          <figure><img src="/noticias/equipo-cliad-mesa.jpg" alt="Equipo de la CLIAD" loading="lazy" /><figcaption><span data-es>Equipo de la CLIAD</span><span data-en>The CLIAD team</span></figcaption></figure>
+          <figure><img src="/noticias/fondo-venezolano-educacion.jpg" alt="Momento del Evento N.º 285" loading="lazy" /><figcaption><span data-es>Momento del Evento N.º 285</span><span data-en>A moment from Event No. 285</span></figcaption></figure>
+          <figure><img src="/noticias/entrega-diplomas-1.jpg" alt="Entrega de diplomas · cohorte 2026-I" loading="lazy" /><figcaption><span data-es>Entrega de diplomas · cohorte 2026-I</span><span data-en>Diploma ceremony · 2026-I cohort</span></figcaption></figure>
+          <figure><img src="/noticias/entrega-diplomas-2.jpg" alt="Entrega de diplomas · cohorte 2026-I" loading="lazy" /><figcaption><span data-es>Entrega de diplomas · cohorte 2026-I</span><span data-en>Diploma ceremony · 2026-I cohort</span></figcaption></figure>
+        </div>
       </div>
     </div>
     <div>
@@ -404,10 +444,10 @@ export default function App() {
       <h2 style={{marginTop: '12px', fontSize: 'clamp(1.6rem,2.6vw,2.1rem)'}} data-es>De un salón de clases a millones de hogares</h2>
       <h2 style={{marginTop: '12px', fontSize: 'clamp(1.6rem,2.6vw,2.1rem)'}} data-en>From a classroom to millions of homes</h2>
       <p style={{color: 'var(--parchment-dim)', marginTop: '20px', fontSize: '0.98rem'}} data-es>
-        Durante décadas, el Profesor Matute formó a generaciones de estudiantes en Venezuela desde las aulas. Ahora, junto a la Dra. Giulliana Matute como Directora Internacional de la Cátedra, ese mismo conocimiento llega —gratis, bilingüe, y accesible desde cualquier lugar— a las comunidades de Estados Unidos donde el consumo de drogas y alcohol afecta a tantas familias, muchas de ellas hispanohablantes que no encuentran recursos en su propio idioma.
+        Durante décadas, el Profesor Matute formó a generaciones de estudiantes en Venezuela desde las aulas. Ahora, junto a la Dra. Guilliana Matute como Directora Internacional de la Cátedra, ese mismo conocimiento llega —gratis, bilingüe, y accesible desde cualquier lugar— a las comunidades de Estados Unidos donde el consumo de drogas y alcohol afecta a tantas familias, muchas de ellas hispanohablantes que no encuentran recursos en su propio idioma.
       </p>
       <p style={{color: 'var(--parchment-dim)', marginTop: '20px', fontSize: '0.98rem'}} data-en>
-        For decades, Professor Matute trained generations of students across Venezuela from the classroom. Now, alongside Dr. Giulliana Matute as International Director of the Chair, that same knowledge reaches — free, bilingual, and accessible from anywhere — communities across the United States where drug and alcohol use affects so many families, many of them Spanish-speaking and without resources in their own language.
+        For decades, Professor Matute trained generations of students across Venezuela from the classroom. Now, alongside Dr. Guilliana Matute as International Director of the Chair, that same knowledge reaches — free, bilingual, and accessible from anywhere — communities across the United States where drug and alcohol use affects so many families, many of them Spanish-speaking and without resources in their own language.
       </p>
       <div className="founder-quote" style={{marginTop: '32px'}}>
         <span data-es>"¡Sigamos trabajando en un mundo libre de drogas, desde el ámbito educativo!"</span>
@@ -438,8 +478,8 @@ export default function App() {
       <div className="res-card">
         <h3 data-es>Vela Matute Institute — Puente a Estados Unidos</h3>
         <h3 data-en>Vela Matute Institute — A bridge to the United States</h3>
-        <p data-es>Bajo la dirección internacional de la Dra. Giulliana Matute, el Instituto lleva el trabajo académico de CLIAD a familias hispanohablantes en Estados Unidos, en un formato gratuito y bilingüe.</p>
-        <p data-en>Under the international direction of Dr. Giulliana Matute, the Institute brings CLIAD's academic work to Spanish-speaking families in the United States, in a free, bilingual format.</p>
+        <p data-es>Bajo la dirección internacional de la Dra. Guilliana Matute, el Instituto lleva el trabajo académico de CLIAD a familias hispanohablantes en Estados Unidos, en un formato gratuito y bilingüe.</p>
+        <p data-en>Under the international direction of Dr. Guilliana Matute, the Institute brings CLIAD's academic work to Spanish-speaking families in the United States, in a free, bilingual format.</p>
       </div>
     </div>
   </div>
@@ -470,8 +510,8 @@ export default function App() {
 
 <footer>
   <div className="wrap footer-row">
-    <p data-es>&copy; 2026 Vela Matute Institute — Un proyecto de Vela Salud, junto al Profesor Hernán Matute y la Dra. Giulliana Matute.</p>
-    <p data-en>&copy; 2026 Vela Matute Institute — A Vela Salud project, together with Professor Hernán Matute and Dr. Giulliana Matute.</p>
+    <p data-es>&copy; 2026 Vela Matute Institute — Un proyecto de Vela Salud, junto al Profesor Hernán Matute y la Dra. Guilliana Matute.</p>
+    <p data-en>&copy; 2026 Vela Matute Institute — A Vela Salud project, together with Professor Hernán Matute and Dr. Guilliana Matute.</p>
   </div>
 </footer>
 
