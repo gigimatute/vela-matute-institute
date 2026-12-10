@@ -2,6 +2,54 @@ import { useState, useEffect } from 'react'
 
 const SHEET_ID = ""; // <-- pega aquí el ID de tu Google Sheet cuando lo tengas listo
 
+// ===== NOTICIAS =====
+// Para agregar una noticia nueva: copia un bloque, ponlo AL INICIO de la lista (la más reciente primero)
+// y cambia los textos. "imagen" y "enlace" son opcionales (puedes borrar esas líneas).
+const noticias = [
+  {
+    id: "ponencia-codependencia-2026-12-10",
+    fechaEs: "Jueves 10 de diciembre de 2026 · 8:00 p. m. (hora de Venezuela) · 7:00 p. m. (hora de Florida)",
+    fechaEn: "Thursday, December 10, 2026 · 8:00 PM Venezuela time · 7:00 PM Florida time",
+    tituloEs: "Abuso de sustancias en codependencia · Ponencia de Lily Pais",
+    tituloEn: "Substance Abuse in Codependency · Talk by Lily Pais",
+    es: [
+      "La Cátedra Libre Antidrogas (CLIAD-UPEL-IPC) invita a la ponencia “Abuso de sustancias en codependencia”, a cargo de Lily Pais: Máster en Coaching Educativo e Inteligencia Emocional, Consejera Profesional en Codependencia (Counselor CAC), escritora y conferencista internacional, desde Miami, Florida.",
+      "La actividad se realiza por Google Meet y forma parte del Servicio Comunitario en Prevención de Drogas, Alcohol y otras Adicciones del Instituto Pedagógico de Caracas (UPEL-IPC). También puedes abrir Google Meet e ingresar el código: ejq-hpwa-vwg",
+      "Responsable en Venezuela: Prof. Hernán Oswaldo Matute Brouzés. Responsable en Estados Unidos, Filial de la CLIAD: Dra. Guilliana Matute, Médico Cirujano.",
+    ],
+    en: [
+      "The Cátedra Libre Antidrogas (CLIAD-UPEL-IPC) invites you to the talk “Substance Abuse in Codependency” by Lily Pais: Master's in Educational Coaching and Emotional Intelligence, Professional Codependency Counselor (CAC), author and international speaker, based in Miami, Florida.",
+      "The session takes place on Google Meet as part of the Community Service in Drug, Alcohol and Other Addictions Prevention program at the Instituto Pedagógico de Caracas (UPEL-IPC). You can also open Google Meet and enter the code: ejq-hpwa-vwg",
+      "Lead in Venezuela: Prof. Hernán Oswaldo Matute Brouzés. Lead in the United States, CLIAD Chapter: Dr. Guilliana Matute, Médico Cirujano (Medical Doctor).",
+    ],
+    enlace: "https://meet.google.com/ejq-hpwa-vwg",
+    enlaceEs: "Unirme por Google Meet",
+    enlaceEn: "Join on Google Meet",
+  },
+  {
+    id: "nombramiento-directora-2026-11",
+    fechaEs: "14 de noviembre de 2026 · Evento N.º 285 · 23.º aniversario de la CLIAD",
+    fechaEn: "November 14, 2026 · Event No. 285 · CLIAD 23rd anniversary",
+    tituloEs: "La Dra. Guilliana Matute asume como Directora Internacional de la Cátedra Libre Antidrogas (CLIAD) en Estados Unidos",
+    tituloEn: "Dr. Guilliana Matute becomes International Director of the Cátedra Libre Antidrogas (CLIAD) in the United States",
+    imagen: "/noticias/gigi-directora-cliad.jpg",
+    alt: "Dra. Guilliana Matute, Directora Internacional de la CLIAD",
+    es: [
+      "En el marco del Evento N.º 285 y del 23.º aniversario de la Cátedra Libre Antidrogas (CLIAD) de la UPEL-IPC, se dio a conocer el nombramiento de la Dra. Guilliana Matute, médica egresada de la Universidad de Carabobo, como Directora Internacional de la CLIAD en Estados Unidos.",
+      "Fundada el 25 de octubre de 2003 por el Prof. Hernán Oswaldo Matute Brouzés, la CLIAD tiene un récord mundial en eventos a nivel universitario, 89 ponentes especialistas y es creadora del Lazo Azul y la Bandera Antidrogas.",
+      "Desde este cargo, la Dra. Matute llevará el modelo pedagógico de la Cátedra a Estados Unidos, comenzando por Florida a partir de 2027, con prevención educativa, gratuita y bilingüe —charlas, talleres y formación de multiplicadores— para escuelas, familias y comunidades hispanas.",
+    ],
+    en: [
+      "During Event No. 285 and the 23rd anniversary of the Cátedra Libre Antidrogas (CLIAD) at UPEL-IPC, the appointment of Dr. Guilliana Matute, a physician trained at the Universidad de Carabobo, as International Director of CLIAD in the United States, was announced.",
+      "Founded on October 25, 2003 by Prof. Hernán Oswaldo Matute Brouzés, CLIAD holds a world record for university-level events, has hosted 89 specialist speakers, and is the creator of the Blue Ribbon and the Anti-Drug Flag.",
+      "In this role, Dr. Matute will bring the Chair's pedagogical model to the United States, beginning in Florida in 2027, with free, bilingual preventive education —talks, workshops and training of multipliers— for schools, families and Hispanic communities.",
+    ],
+    citaEs: "Prevenir es la forma más bonita de cuidar.",
+    citaEn: "Prevention is the most beautiful way to care.",
+    citaAutor: "Dra. Guilliana Matute",
+  },
+];
+
 const defaultDistinciones = [
   { es: "Doctorado Honoris Causa, otorgado por unanimidad del Consejo Universitario de la UPEL (6 de julio de 2024)", en: "Doctorate Honoris Causa, awarded unanimously by UPEL's University Council (July 6, 2024)" },
   { es: "Reconocido por instituciones internacionales como el único con casi 300 sesiones de educación continua sobre prevención de una vida libre de drogas y alcohol", en: "Recognized by international institutions as the only one with nearly 300 continuing-education sessions on preventing drug and alcohol addiction" },
@@ -363,30 +411,33 @@ export default function App() {
   <div className="wrap">
     <p className="eyebrow" data-es>Noticias</p>
     <p className="eyebrow" data-en>News</p>
-    <article className="news-card">
-      <img className="news-cover" src="/noticias/gigi-directora-cliad.jpg" alt="Dra. Guilliana Matute, Directora Internacional de la CLIAD" loading="lazy" />
+    {noticias.map((n) => (
+    <article className="news-card" key={n.id}>
+      {n.imagen && <img className="news-cover" src={n.imagen} alt={n.alt} loading="lazy" />}
       <div className="news-body">
-        <p className="news-date" data-es>14 de noviembre de 2026 · Evento N.º 285 · 23.º aniversario de la CLIAD</p>
-        <p className="news-date" data-en>November 14, 2026 · Event No. 285 · CLIAD 23rd anniversary</p>
-        <h2 className="news-title" data-es-block>La Dra. Guilliana Matute asume como Directora Internacional de la Cátedra Libre Antidrogas (CLIAD), Sede Miami, Florida (USA)</h2>
-        <h2 className="news-title" data-en-block>Dr. Guilliana Matute becomes International Director of the Cátedra Libre Antidrogas (CLIAD), Miami Chapter, Florida (USA)</h2>
-        <div data-es-block>
-          <p>En el marco del Evento N.º 285 y del 23.º aniversario de la Cátedra Libre Antidrogas (CLIAD) de la UPEL-IPC, se dio a conocer el nombramiento de la Dra. Guilliana Matute, médica egresada de la Universidad de Carabobo, como Directora Internacional de la CLIAD, Sede Miami, Florida (USA).</p>
-          <p>Fundada el 25 de octubre de 2003 por el Prof. Hernán Oswaldo Matute Brouzés, la CLIAD tiene un récord mundial en eventos a nivel universitario, 89 ponentes especialistas y es creadora del Lazo Azul y la Bandera Antidrogas.</p>
-          <p>Desde este cargo, la Dra. Matute llevará el modelo pedagógico de la Cátedra a Estados Unidos, comenzando por Florida a partir de 2027, con prevención educativa, gratuita y bilingüe —charlas, talleres y formación de multiplicadores— para escuelas, familias y comunidades hispanas.</p>
-        </div>
-        <div data-en-block>
-          <p>During Event No. 285 and the 23rd anniversary of the Cátedra Libre Antidrogas (CLIAD) at UPEL-IPC, the appointment of Dr. Guilliana Matute, a physician trained at the Universidad de Carabobo, as International Director of CLIAD, Miami Chapter, Florida (USA), was announced.</p>
-          <p>Founded on October 25, 2003 by Prof. Hernán Oswaldo Matute Brouzés, CLIAD holds a world record for university-level events, has hosted 89 specialist speakers, and is the creator of the Blue Ribbon and the Anti-Drug Flag.</p>
-          <p>In this role, Dr. Matute will bring the Chair's pedagogical model to the United States, beginning in Florida in 2027, with free, bilingual preventive education —talks, workshops and training of multipliers— for schools, families and Hispanic communities.</p>
-        </div>
-        <div className="founder-quote" style={{marginTop: '20px'}}>
-          <span data-es>"Prevenir es la forma más bonita de cuidar."</span>
-          <span data-en>"Prevention is the most beautiful way to care."</span>
-          <cite data-es>Dra. Guilliana Matute</cite><cite data-en>Dr. Guilliana Matute</cite>
-        </div>
+        <p className="news-date" data-es>{n.fechaEs}</p>
+        <p className="news-date" data-en>{n.fechaEn}</p>
+        <h2 className="news-title" data-es-block>{n.tituloEs}</h2>
+        <h2 className="news-title" data-en-block>{n.tituloEn}</h2>
+        <div data-es-block>{n.es.map((t, i) => <p key={i}>{t}</p>)}</div>
+        <div data-en-block>{n.en.map((t, i) => <p key={i}>{t}</p>)}</div>
+        {n.enlace && (
+          <p style={{marginTop: '16px'}}>
+            <a className="btn btn-primary" href={n.enlace} target="_blank" rel="noopener noreferrer">
+              <span data-es>{n.enlaceEs || 'Más información'}</span><span data-en>{n.enlaceEn || 'Learn more'}</span>
+            </a>
+          </p>
+        )}
+        {n.citaEs && (
+          <div className="founder-quote" style={{marginTop: '20px'}}>
+            <span data-es>"{n.citaEs}"</span>
+            <span data-en>"{n.citaEn}"</span>
+            <cite data-es>{n.citaAutor}</cite><cite data-en>{n.citaAutor}</cite>
+          </div>
+        )}
       </div>
     </article>
+    ))}
   </div>
 </section>
 
@@ -420,8 +471,8 @@ export default function App() {
       <img className="person-photo" src="/noticias/gigi-graduacion-unicarabobo.jpg" alt="Dra. Guilliana Matute, médica egresada de la Universidad de Carabobo" loading="lazy" style={{objectPosition: '52% 30%'}} />
       <div className="founder-name" data-es>Dra. Guilliana Matute</div>
       <div className="founder-name" data-en>Dr. Guilliana Matute</div>
-      <div className="founder-role" data-es>Directora Internacional de la CLIAD · Sede Miami, Florida (USA)</div>
-      <div className="founder-role" data-en>International Director of CLIAD · Miami Chapter, Florida (USA)</div>
+      <div className="founder-role" data-es>Directora Internacional de la CLIAD · Estados Unidos (USA)</div>
+      <div className="founder-role" data-en>International Director of CLIAD · United States (USA)</div>
       <div className="founder-bio">
         <p data-es>Médico y fundadora de Vela Salud. Lidera la proyección internacional de la Cátedra, llevando su misión académica a comunidades hispanohablantes en Estados Unidos.</p>
         <p data-en>Physician and founder of Vela Salud. Leads the Chair's international outreach, bringing its academic mission to Spanish-speaking communities in the United States.</p>
