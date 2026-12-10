@@ -395,7 +395,7 @@ export default function App() {
     <div className="founder-card">
       <p className="eyebrow" data-es>Quiénes dirigen la Cátedra</p>
       <p className="eyebrow" data-en>Who leads the Chair</p>
-      <img className="person-photo" src="/noticias/prof-hernan-matute.jpg" alt="Prof. Hernán Oswaldo Matute Brouzés, fundador de la Cátedra Libre Antidrogas (CLIAD)" loading="lazy" />
+      <img className="person-photo" src="/noticias/prof-hernan-matute.jpg" alt="Prof. Hernán Oswaldo Matute Brouzés, fundador de la Cátedra Libre Antidrogas (CLIAD)" loading="lazy" style={{objectPosition: 'center 4%'}} />
       <div className="founder-name" data-es>Prof. Dr. h.c. Hernán Oswaldo Matute Brouzés</div>
       <div className="founder-name" data-en>Prof. Dr. h.c. Hernán Oswaldo Matute Brouzés</div>
       <div className="founder-role" data-es>Profesor Emérito · Doctor Honoris Causa (UPEL) · Fundador y Coordinador General, CLIAD</div>
@@ -417,7 +417,7 @@ export default function App() {
 
       <div style={{height: '1px', background: 'var(--line)', margin: '26px 0'}}></div>
 
-      <img className="person-photo" src="/noticias/gigi-directora-cliad.jpg" alt="Dra. Guilliana Matute, Directora Internacional de la CLIAD" loading="lazy" style={{objectPosition: 'center 12%'}} />
+      <img className="person-photo" src="/noticias/gigi-graduacion-unicarabobo.jpg" alt="Dra. Guilliana Matute, médica egresada de la Universidad de Carabobo" loading="lazy" style={{objectPosition: '52% 30%'}} />
       <div className="founder-name" data-es>Dra. Guilliana Matute</div>
       <div className="founder-name" data-en>Dr. Guilliana Matute</div>
       <div className="founder-role" data-es>Directora Internacional de la CLIAD · Sede Miami, Florida (USA)</div>
