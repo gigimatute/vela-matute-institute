@@ -7,6 +7,27 @@ const SHEET_ID = ""; // <-- pega aquí el ID de tu Google Sheet cuando lo tengas
 // y cambia los textos. "imagen" y "enlace" son opcionales (puedes borrar esas líneas).
 const noticias = [
   {
+    id: "evento-294-2026-12-12",
+    fechaEs: "Sábado 12 de diciembre de 2026 · Caracas, Venezuela · Evento N.º 294",
+    fechaEn: "Saturday, December 12, 2026 · Caracas, Venezuela · Event No. 294",
+    tituloEs: "Análisis Multidimensional de las Adicciones y sus Paradigmas · Evento N.º 294 de la CLIAD",
+    tituloEn: "A Multidimensional Analysis of Addictions and Their Paradigms · CLIAD Event No. 294",
+    imagen: "/noticias/evento-294-grupo.jpg",
+    alt: "Participantes del Evento N.º 294 de la Cátedra Libre Antidrogas en Caracas",
+    es: [
+      "La Cátedra Libre Antidrogas (CLIAD-UPEL-IPC) realizó en Caracas el Evento N.º 294, décimo del Semestre 2026-II y quinto en modalidad presencial. Antes se habían realizado cinco eventos virtuales: uno desde Argentina, uno desde Colombia, uno desde México y dos desde Estados Unidos.",
+      "Ponente central: Dra. Gladys Emilia Venegas, profesora universitaria de la Facultad de Farmacia de la UCV, la USM y la UNEFA, con el tema “Análisis Multidimensional de las Adicciones y sus Paradigmas”. La jornada incluyó testimonios de Alcohólicos Anónimos (A.A.).",
+      "Responsable: Prof. Hernán Oswaldo Matute Brouzés.",
+      "¡Rumbo a los 300 eventos! ¡Y vamos por más!",
+    ],
+    en: [
+      "The Cátedra Libre Antidrogas (CLIAD-UPEL-IPC) held Event No. 294 in Caracas, the 10th of the 2026-II semester and the 5th in-person event. Five virtual events had already taken place: one from Argentina, one from Colombia, one from Mexico and two from the United States.",
+      "Keynote speaker: Dr. Gladys Emilia Venegas, university professor at the Faculty of Pharmacy of UCV, USM and UNEFA, on “A Multidimensional Analysis of Addictions and Their Paradigms.” The session included testimonies from Alcoholics Anonymous (A.A.).",
+      "Lead: Prof. Hernán Oswaldo Matute Brouzés.",
+      "On the road to 300 events — and we're going for more!",
+    ],
+  },
+  {
     id: "ponencia-codependencia-2026-12-10",
     fechaEs: "Jueves 10 de diciembre de 2026 · 8:00 p. m. (hora de Venezuela) · 7:00 p. m. (hora de Florida)",
     fechaEn: "Thursday, December 10, 2026 · 8:00 PM Venezuela time · 7:00 PM Florida time",
@@ -476,6 +497,18 @@ export default function App() {
       <div className="founder-bio">
         <p data-es>Médico y fundadora de Vela Salud. Lidera la proyección internacional de la Cátedra, llevando su misión académica a comunidades hispanohablantes en Estados Unidos.</p>
         <p data-en>Physician and founder of Vela Salud. Leads the Chair's international outreach, bringing its academic mission to Spanish-speaking communities in the United States.</p>
+      </div>
+
+      <div style={{marginTop: '26px'}}>
+        <p className="eyebrow" data-es>Galería · Evento N.º 294</p>
+        <p className="eyebrow" data-en>Gallery · Event No. 294</p>
+        <div className="gallery">
+          <figure><img src="/noticias/evento-294-grupo.jpg" alt="Participantes del Evento N.º 294" loading="lazy" /><figcaption><span data-es>Participantes del Evento N.º 294</span><span data-en>Participants of Event No. 294</span></figcaption></figure>
+          <figure><img src="/noticias/evento-294-salon.jpg" alt="Ponencia en el Evento N.º 294" loading="lazy" /><figcaption><span data-es>Ponencia en el Evento N.º 294</span><span data-en>Talk at Event No. 294</span></figcaption></figure>
+          <figure><img src="/noticias/evento-294-audiencia.jpg" alt="Asistentes durante el Evento N.º 294" loading="lazy" /><figcaption><span data-es>Asistentes durante el Evento N.º 294</span><span data-en>Attendees during Event No. 294</span></figcaption></figure>
+          <figure><img src="/noticias/evento-294-asistentes.jpg" alt="Sala del Evento N.º 294" loading="lazy" /><figcaption><span data-es>Sala del Evento N.º 294</span><span data-en>The room at Event No. 294</span></figcaption></figure>
+          <figure><img src="/noticias/evento-294-responsable.jpg" alt="Evento N.º 294 · 12 de diciembre de 2026" loading="lazy" /><figcaption><span data-es>Evento N.º 294 · 12 de diciembre de 2026</span><span data-en>Event No. 294 · December 12, 2026</span></figcaption></figure>
+        </div>
       </div>
 
       <div style={{marginTop: '26px'}}>
