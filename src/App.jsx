@@ -469,7 +469,7 @@ export default function App() {
           <div className="founder-quote" style={{marginTop: '20px'}}>
             <span data-es>"{n.citaEs}"</span>
             <span data-en>"{n.citaEn}"</span>
-            <cite data-es>{n.citaAutor}</cite><cite data-en>{n.citaAutor}</cite>
+            <cite>{n.citaAutor}</cite>
           </div>
         )}
       </div>
