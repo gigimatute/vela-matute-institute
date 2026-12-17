@@ -7,6 +7,25 @@ const SHEET_ID = ""; // <-- pega aquí el ID de tu Google Sheet cuando lo tengas
 // y cambia los textos. "imagen" y "enlace" son opcionales (puedes borrar esas líneas).
 const noticias = [
   {
+    id: "cronista-baruta-2026-12-17",
+    fechaEs: "Jueves 17 de diciembre de 2026 · Las Mercedes, Baruta, Venezuela",
+    fechaEn: "Thursday, December 17, 2026 · Las Mercedes, Baruta, Venezuela",
+    tituloEs: "El Prof. Hernán Oswaldo Matute Brouzés es juramentado como Cronista Oficial del Municipio Baruta",
+    tituloEn: "Prof. Hernán Oswaldo Matute Brouzés is sworn in as Official Chronicler of Baruta Municipality",
+    imagen: "/noticias/cronista-baruta.jpg",
+    alt: "Invitación a la juramentación del Prof. Hernán Oswaldo Matute Brouzés como Cronista Oficial del Municipio Baruta",
+    es: [
+      "El Prof. Hernán Oswaldo Matute Brouzés, Director y Fundador de la Cátedra Libre Antidrogas (CLIAD-UPEL-IPC), fue juramentado como Nuevo Cronista Oficial Municipal de Baruta, tras ganar el Concurso Público convocado para tal fin.",
+      "El acto se realizó a las 11:00 a. m. en la sede del Concejo Municipal de Baruta, en Las Mercedes, entre la calle París y la Av. Principal de Las Mercedes.",
+      "Desde la CLIAD y el Instituto Vela Matute celebramos este logro y le enviamos nuestras felicitaciones y éxitos en esta nueva misión.",
+    ],
+    en: [
+      "Prof. Hernán Oswaldo Matute Brouzés, Director and Founder of the Cátedra Libre Antidrogas (CLIAD-UPEL-IPC), was sworn in as the new Official Municipal Chronicler of Baruta after winning the public competition held for the post.",
+      "The ceremony took place at 11:00 a.m. at the headquarters of the Baruta Municipal Council in Las Mercedes, between Calle París and Av. Principal de Las Mercedes.",
+      "CLIAD and Vela Matute Institute celebrate this achievement and wish him great success in this new role.",
+    ],
+  },
+  {
     id: "evento-294-2026-12-12",
     fechaEs: "Sábado 12 de diciembre de 2026 · Caracas, Venezuela · Evento N.º 294",
     fechaEn: "Saturday, December 12, 2026 · Caracas, Venezuela · Event No. 294",
