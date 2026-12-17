@@ -55,35 +55,35 @@ const noticias = [
     es: [
       "La Cátedra Libre Antidrogas (CLIAD-UPEL-IPC) realizó por Google Meet la ponencia “Abuso de sustancias en codependencia”, a cargo de Lily Pais: Máster en Coaching Educativo e Inteligencia Emocional, Consejera Profesional en Codependencia (Counselor CAC), escritora y conferencista internacional, desde Miami, Florida. Contó con más de 37 asistentes virtuales.",
       "La actividad forma parte del Servicio Comunitario en Prevención de Drogas, Alcohol y otras Adicciones del Instituto Pedagógico de Caracas (UPEL-IPC), y cerró con el tema de la codependencia en el abuso de sustancias.",
-      "Responsable en Venezuela: Prof. Hernán Oswaldo Matute Brouzés. Responsable en Estados Unidos, Filial de la CLIAD: Dra. Guilliana Matute, Médico Cirujano.",
+      "Responsable en Venezuela: Prof. Hernán Oswaldo Matute Brouzés. Responsable en Estados Unidos, Filial de la CLIAD: Dra. Giulliana Matute, Médico Cirujano.",
     ],
     en: [
       "The Cátedra Libre Antidrogas (CLIAD-UPEL-IPC) held the talk “Substance Abuse in Codependency” on Google Meet, led by Lily Pais: Master's in Educational Coaching and Emotional Intelligence, Professional Codependency Counselor (CAC), author and international speaker, based in Miami, Florida. More than 37 people attended virtually.",
       "The session is part of the Community Service in Drug, Alcohol and Other Addictions Prevention program at the Instituto Pedagógico de Caracas (UPEL-IPC), and closed with the topic of codependency in substance abuse.",
-      "Lead in Venezuela: Prof. Hernán Oswaldo Matute Brouzés. Lead in the United States, CLIAD Chapter: Dr. Guilliana Matute, Médico Cirujano (Medical Doctor).",
+      "Lead in Venezuela: Prof. Hernán Oswaldo Matute Brouzés. Lead in the United States, CLIAD Chapter: Dr. Giulliana Matute, Médico Cirujano (Medical Doctor).",
     ],
   },
   {
     id: "nombramiento-directora-2026-11",
     fechaEs: "14 de noviembre de 2026 · Evento N.º 285 · 23.º aniversario de la CLIAD",
     fechaEn: "November 14, 2026 · Event No. 285 · CLIAD 23rd anniversary",
-    tituloEs: "La Dra. Guilliana Matute asume como Directora Internacional de la Cátedra Libre Antidrogas (CLIAD) en Estados Unidos",
-    tituloEn: "Dr. Guilliana Matute becomes International Director of the Cátedra Libre Antidrogas (CLIAD) in the United States",
+    tituloEs: "La Dra. Giulliana Matute asume como Directora Internacional de la Cátedra Libre Antidrogas (CLIAD) en Estados Unidos",
+    tituloEn: "Dr. Giulliana Matute becomes International Director of the Cátedra Libre Antidrogas (CLIAD) in the United States",
     imagen: "/noticias/gigi-directora-cliad.jpg",
-    alt: "Dra. Guilliana Matute, Directora Internacional de la CLIAD",
+    alt: "Dra. Giulliana Matute, Directora Internacional de la CLIAD",
     es: [
-      "En el marco del Evento N.º 285 y del 23.º aniversario de la Cátedra Libre Antidrogas (CLIAD) de la UPEL-IPC, se dio a conocer el nombramiento de la Dra. Guilliana Matute, médica egresada de la Universidad de Carabobo, como Directora Internacional de la CLIAD en Estados Unidos.",
+      "En el marco del Evento N.º 285 y del 23.º aniversario de la Cátedra Libre Antidrogas (CLIAD) de la UPEL-IPC, se dio a conocer el nombramiento de la Dra. Giulliana Matute, médica egresada de la Universidad de Carabobo, como Directora Internacional de la CLIAD en Estados Unidos.",
       "Fundada el 25 de octubre de 2003 por el Prof. Hernán Oswaldo Matute Brouzés, la CLIAD tiene un récord mundial en eventos a nivel universitario, 89 ponentes especialistas y es creadora del Lazo Azul y la Bandera Antidrogas.",
       "Desde este cargo, la Dra. Matute llevará el modelo pedagógico de la Cátedra a Estados Unidos, comenzando por Florida a partir de 2027, con prevención educativa, gratuita y bilingüe —charlas, talleres y formación de multiplicadores— para escuelas, familias y comunidades hispanas.",
     ],
     en: [
-      "During Event No. 285 and the 23rd anniversary of the Cátedra Libre Antidrogas (CLIAD) at UPEL-IPC, the appointment of Dr. Guilliana Matute, a physician trained at the Universidad de Carabobo, as International Director of CLIAD in the United States, was announced.",
+      "During Event No. 285 and the 23rd anniversary of the Cátedra Libre Antidrogas (CLIAD) at UPEL-IPC, the appointment of Dr. Giulliana Matute, a physician trained at the Universidad de Carabobo, as International Director of CLIAD in the United States, was announced.",
       "Founded on October 25, 2003 by Prof. Hernán Oswaldo Matute Brouzés, CLIAD holds a world record for university-level events, has hosted 89 specialist speakers, and is the creator of the Blue Ribbon and the Anti-Drug Flag.",
       "In this role, Dr. Matute will bring the Chair's pedagogical model to the United States, beginning in Florida in 2027, with free, bilingual preventive education —talks, workshops and training of multipliers— for schools, families and Hispanic communities.",
     ],
     citaEs: "Prevenir es la forma más bonita de cuidar.",
     citaEn: "Prevention is the most beautiful way to care.",
-    citaAutor: "Dra. Guilliana Matute",
+    citaAutor: "Dra. Giulliana Matute",
   },
 ];
 
@@ -505,9 +505,9 @@ export default function App() {
 
       <div style={{height: '1px', background: 'var(--line)', margin: '26px 0'}}></div>
 
-      <img className="person-photo" src="/noticias/gigi-graduacion-unicarabobo.jpg" alt="Dra. Guilliana Matute, médica egresada de la Universidad de Carabobo" loading="lazy" style={{objectPosition: '52% 30%'}} />
-      <div className="founder-name" data-es>Dra. Guilliana Matute</div>
-      <div className="founder-name" data-en>Dr. Guilliana Matute</div>
+      <img className="person-photo" src="/noticias/gigi-graduacion-unicarabobo.jpg" alt="Dra. Giulliana Matute, médica egresada de la Universidad de Carabobo" loading="lazy" style={{objectPosition: '52% 30%'}} />
+      <div className="founder-name" data-es>Dra. Giulliana Matute</div>
+      <div className="founder-name" data-en>Dr. Giulliana Matute</div>
       <div className="founder-role" data-es>Directora Internacional de la CLIAD · Estados Unidos (USA)</div>
       <div className="founder-role" data-en>International Director of CLIAD · United States (USA)</div>
       <div className="founder-bio">
@@ -548,10 +548,10 @@ export default function App() {
       <h2 style={{marginTop: '12px', fontSize: 'clamp(1.6rem,2.6vw,2.1rem)'}} data-es>De un salón de clases a millones de hogares</h2>
       <h2 style={{marginTop: '12px', fontSize: 'clamp(1.6rem,2.6vw,2.1rem)'}} data-en>From a classroom to millions of homes</h2>
       <p style={{color: 'var(--parchment-dim)', marginTop: '20px', fontSize: '0.98rem'}} data-es>
-        Durante décadas, el Profesor Matute formó a generaciones de estudiantes en Venezuela desde las aulas. Ahora, junto a la Dra. Guilliana Matute como Directora Internacional de la Cátedra, ese mismo conocimiento llega —gratis, bilingüe, y accesible desde cualquier lugar— a las comunidades de Estados Unidos donde el consumo de drogas y alcohol afecta a tantas familias, muchas de ellas hispanohablantes que no encuentran recursos en su propio idioma.
+        Durante décadas, el Profesor Matute formó a generaciones de estudiantes en Venezuela desde las aulas. Ahora, junto a la Dra. Giulliana Matute como Directora Internacional de la Cátedra, ese mismo conocimiento llega —gratis, bilingüe, y accesible desde cualquier lugar— a las comunidades de Estados Unidos donde el consumo de drogas y alcohol afecta a tantas familias, muchas de ellas hispanohablantes que no encuentran recursos en su propio idioma.
       </p>
       <p style={{color: 'var(--parchment-dim)', marginTop: '20px', fontSize: '0.98rem'}} data-en>
-        For decades, Professor Matute trained generations of students across Venezuela from the classroom. Now, alongside Dr. Guilliana Matute as International Director of the Chair, that same knowledge reaches — free, bilingual, and accessible from anywhere — communities across the United States where drug and alcohol use affects so many families, many of them Spanish-speaking and without resources in their own language.
+        For decades, Professor Matute trained generations of students across Venezuela from the classroom. Now, alongside Dr. Giulliana Matute as International Director of the Chair, that same knowledge reaches — free, bilingual, and accessible from anywhere — communities across the United States where drug and alcohol use affects so many families, many of them Spanish-speaking and without resources in their own language.
       </p>
       <div className="founder-quote" style={{marginTop: '32px'}}>
         <span data-es>"¡Sigamos trabajando en un mundo libre de drogas, desde el ámbito educativo!"</span>
@@ -582,8 +582,8 @@ export default function App() {
       <div className="res-card">
         <h3 data-es>Vela Matute Institute — Puente a Estados Unidos</h3>
         <h3 data-en>Vela Matute Institute — A bridge to the United States</h3>
-        <p data-es>Bajo la dirección internacional de la Dra. Guilliana Matute, el Instituto lleva el trabajo académico de CLIAD a familias hispanohablantes en Estados Unidos, en un formato gratuito y bilingüe.</p>
-        <p data-en>Under the international direction of Dr. Guilliana Matute, the Institute brings CLIAD's academic work to Spanish-speaking families in the United States, in a free, bilingual format.</p>
+        <p data-es>Bajo la dirección internacional de la Dra. Giulliana Matute, el Instituto lleva el trabajo académico de CLIAD a familias hispanohablantes en Estados Unidos, en un formato gratuito y bilingüe.</p>
+        <p data-en>Under the international direction of Dr. Giulliana Matute, the Institute brings CLIAD's academic work to Spanish-speaking families in the United States, in a free, bilingual format.</p>
       </div>
     </div>
   </div>
@@ -614,8 +614,8 @@ export default function App() {
 
 <footer>
   <div className="wrap footer-row">
-    <p data-es>&copy; 2026 Vela Matute Institute — Un proyecto de Vela Salud, junto al Profesor Hernán Matute y la Dra. Guilliana Matute.</p>
-    <p data-en>&copy; 2026 Vela Matute Institute — A Vela Salud project, together with Professor Hernán Matute and Dr. Guilliana Matute.</p>
+    <p data-es>&copy; 2026 Vela Matute Institute — Un proyecto de Vela Salud, junto al Profesor Hernán Matute y la Dra. Giulliana Matute.</p>
+    <p data-en>&copy; 2026 Vela Matute Institute — A Vela Salud project, together with Professor Hernán Matute and Dr. Giulliana Matute.</p>
   </div>
 </footer>
 
