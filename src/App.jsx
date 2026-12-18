@@ -13,15 +13,27 @@ const noticias = [
     tituloEs: "El Prof. Hernán Oswaldo Matute Brouzés es juramentado como Cronista Oficial del Municipio Baruta",
     tituloEn: "Prof. Hernán Oswaldo Matute Brouzés is sworn in as Official Chronicler of Baruta Municipality",
     imagen: "/noticias/cronista-baruta.jpg",
+    video: "/noticias/cronista-baruta-video.mp4",
+    videoPoster: "/noticias/cronista-baruta-video-poster.jpg",
+    galeria: [
+      { src: "/noticias/cronista-baruta-1.jpg", es: "Aplausos durante la juramentación en el Concejo Municipal de Baruta", en: "Applause during the swearing-in at the Baruta Municipal Council" },
+      { src: "/noticias/cronista-baruta-3.jpg", es: "Foto grupal tras el acto de juramentación", en: "Group photo after the swearing-in ceremony" },
+      { src: "/noticias/cronista-baruta-4.jpg", es: "Foto grupal en la sede del Concejo Municipal", en: "Group photo at the Municipal Council headquarters" },
+      { src: "/noticias/cronista-baruta-5.jpg", es: "Asistentes al acto de juramentación", en: "Attendees at the swearing-in ceremony" },
+      { src: "/noticias/cronista-baruta-2.jpg", es: "Momento del acto de juramentación", en: "A moment from the swearing-in ceremony", ancho: true },
+      { src: "/noticias/cronista-baruta-comunicado-upel.jpg", es: "Comunicado del Vicerrectorado de Investigación y Postgrado de la UPEL", en: "Statement from UPEL's Vice-Rectorate for Research and Graduate Studies", texto: true },
+    ],
     alt: "Invitación a la juramentación del Prof. Hernán Oswaldo Matute Brouzés como Cronista Oficial del Municipio Baruta",
     es: [
       "El Prof. Hernán Oswaldo Matute Brouzés, Director y Fundador de la Cátedra Libre Antidrogas (CLIAD-UPEL-IPC), fue juramentado como Nuevo Cronista Oficial Municipal de Baruta, tras ganar el Concurso Público convocado para tal fin.",
       "El acto se realizó a las 11:00 a. m. en la sede del Concejo Municipal de Baruta, en Las Mercedes, entre la calle París y la Av. Principal de Las Mercedes.",
+      "El Vicerrectorado de Investigación y Postgrado de la UPEL, a cargo de la Dra. Moraima Esteves, celebró públicamente su juramentación y destacó su dedicación académica y su aporte a la vida institucional.",
       "Desde la CLIAD y el Instituto Vela Matute celebramos este logro y le enviamos nuestras felicitaciones y éxitos en esta nueva misión.",
     ],
     en: [
       "Prof. Hernán Oswaldo Matute Brouzés, Director and Founder of the Cátedra Libre Antidrogas (CLIAD-UPEL-IPC), was sworn in as the new Official Municipal Chronicler of Baruta after winning the public competition held for the post.",
       "The ceremony took place at 11:00 a.m. at the headquarters of the Baruta Municipal Council in Las Mercedes, between Calle París and Av. Principal de Las Mercedes.",
+      "UPEL's Vice-Rectorate for Research and Graduate Studies, led by Dr. Moraima Esteves, publicly celebrated his swearing-in and highlighted his academic dedication and his contribution to institutional life.",
       "CLIAD and Vela Matute Institute celebrate this achievement and wish him great success in this new role.",
     ],
   },
@@ -458,6 +470,21 @@ export default function App() {
         <h2 className="news-title" data-en-block>{n.tituloEn}</h2>
         <div data-es-block>{n.es.map((t, i) => <p key={i}>{t}</p>)}</div>
         <div data-en-block>{n.en.map((t, i) => <p key={i}>{t}</p>)}</div>
+        {n.video && (
+          <video controls preload="metadata" playsInline poster={n.videoPoster} style={{width: '100%', maxHeight: '440px', borderRadius: '10px', marginTop: '16px', background: '#000'}}>
+            <source src={n.video} type="video/mp4" />
+          </video>
+        )}
+        {n.galeria && (
+          <div className="gallery">
+            {n.galeria.map((g, i) => (
+              <figure key={i} style={g.ancho || g.texto ? {gridColumn: '1 / -1'} : undefined}>
+                <img src={g.src} alt={g.es} loading="lazy" style={g.texto ? {height: 'auto', objectFit: 'contain'} : g.ancho ? {height: '300px', objectPosition: 'center 40%'} : undefined} />
+                <figcaption><span data-es>{g.es}</span><span data-en>{g.en}</span></figcaption>
+              </figure>
+            ))}
+          </div>
+        )}
         {n.enlace && (
           <p style={{marginTop: '16px'}}>
             <a className="btn btn-primary" href={n.enlace} target="_blank" rel="noopener noreferrer">
